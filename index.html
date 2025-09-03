@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpeedRiders - Bike Showroom</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f7f7f7;
+            color: #333;
+        }
+
+        header {
+            background-color: #111;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #222;
+            text-align: center;
+            padding: 10px 0;
+        }
+
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            padding: 12px 18px;
+            display: inline-block;
+        }
+
+        nav a:hover {
+            background-color: #444;
+        }
+
+        .hero {
+            background-image: url('https://via.placeholder.com/1500x500?text=Welcome+to+SpeedRiders+Showroom');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        .section {
+            padding: 50px 20px;
+            text-align: center;
+        }
+
+        .bikes {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .bike-card {
+            background-color: #fff;
+            width: 280px;
+            border-radius: 8px;
+            box-shadow: 0 0 8px rgba(0,0,0,0.1);
+            overflow: hidden;
+            transition: transform 0.2s ease;
+        }
+
+        .bike-card:hover {
+            transform: scale(1.03);
+        }
+
+        .bike-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .bike-card h3 {
+            margin: 10px 0;
+        }
+
+        .contact-form {
+            max-width: 500px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .contact-form input, .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .contact-form input[type="submit"] {
+            background-color: #111;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+
+        .contact-form input[type="submit"]:hover {
+            background-color: #333;
+        }
+
+        footer {
+            background-color: #111;
+            color: white;
+            text-align: center;
+            padding: 15px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>SpeedRiders Showroom</h1>
+        <p>Your Destination for Premium Bikes</p>
+    </header>
+
+    <nav>
+        <a href="#bikes">Bikes</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="hero">
+        <h1>Ride with Power & Style</h1>
+        <p>Explore the latest models in performance and comfort</p>
+    </div>
+
+    <div class="section" id="bikes">
+        <h2>Featured Bikes</h2>
+        <div class="bikes">
+            <div class="bike-card">
+                <img src="https://via.placeholder.com/300x180?text=Yamaha+R15" alt="Yamaha R15">
+                <h3>Yamaha R15 V4</h3>
+                <p>Price: $3,500</p>
+            </div>
+            <div class="bike-card">
+                <img src="https://via.placeholder.com/300x180?text=Kawasaki+Ninja" alt="Kawasaki Ninja">
+                <h3>Kawasaki Ninja 400</h3>
+                <p>Price: $5,000</p>
+            </div>
+            <div class="bike-card">
+                <img src="https://via.placeholder.com/300x180?text=Royal+Enfield" alt="Royal Enfield">
+                <h3>Royal Enfield Classic 350</h3>
+                <p>Price: $2,800</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section" id="about">
+        <h2>About Us</h2>
+        <p>SpeedRiders is your trusted destination for high-quality motorcycles from top global brands. With a passion for two wheels and a commitment to customer satisfaction, we help you choose the perfect ride—be it a sportbike, cruiser, or tourer.</p>
+    </div>
+
+    <div class="section" id="contact">
+        <h2>Contact Us</h2>
+        <div class="contact-form">
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+                <input type="submit" value="Send Message">
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 SpeedRiders Showroom. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
